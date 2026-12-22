@@ -36,5 +36,5 @@ def predict(tx:Transaction):
 
     return{
         "fraud_probability": round(prob,4),
-        "prediction": "Fraud" if prob>=0.5 else "Legitimate"
+        "prediction": "Fraud" if prob>=0.85 else "Legitimate"
     }
