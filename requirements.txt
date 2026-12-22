@@ -1,0 +1,9 @@
+--extra-index-url https://dowmload.pytorch.org/whl/cpu
+fastapi
+uvicorn
+streamlit
+torch
+scikit-learn==1.6.1
+pandas
+joblib
+requests
