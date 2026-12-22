@@ -90,7 +90,7 @@ fraud-detection-ai/
    ```bash
    uvicorn api:app --reload
    ```
-   *(Swagger API docs available at `http://127.0.0/docs`.)*
+   *(Swagger API docs available at `http://127.0.0.1:8000/docs`.)*
 
 4. **Start the Streamlit dashboard (Terminal 2):**
    ```bash
